@@ -1,5 +1,5 @@
 import type { Product, Testimonial } from '@/lib/types';
-import { Server, Database, HardDrive, ShieldCheck } from 'lucide-react';
+import { Server, Database, HardDrive, ShieldCheck, Zap, Users, Clock } from 'lucide-react';
 
 export const products: Product[] = [
   {
@@ -43,32 +43,50 @@ export const products: Product[] = [
   },
 ];
 
+export const features = [
+    {
+        icon: Zap,
+        title: "Fast onboarding",
+        description: "Get your new team members up and running in days, not weeks. Our streamlined process ensures a smooth and efficient start."
+    },
+    {
+        icon: Users,
+        title: "Access to top-tier talent",
+        description: "We connect you with a curated network of experienced professionals, ensuring you get the best fit for your team."
+    },
+    {
+        icon: Clock,
+        title: "Flexible contracts",
+        description: "Scale your team up or down as needed with our flexible contract options, giving you the agility to adapt to changing project demands."
+    }
+];
+
 export const testimonials: Testimonial[] = [
   {
     id: 'testimonial-1',
     quote:
-      'Enterprise Cloudfront provided the scalable infrastructure we needed to grow our business by 300% year-over-year. Their reliability and support are second to none.',
+      'Venator transformed our hiring process. We onboarded a senior engineer in just 5 days, a process that used to take us months. The quality of talent is exceptional.',
     name: 'Jane Doe',
-    title: 'CTO, Quantum Inc.',
-    company: 'Quantum Inc.',
+    title: 'CTO, Innovate Inc.',
+    company: 'Innovate Inc.',
     logoId: 'logo-quantum-inc',
   },
   {
     id: 'testimonial-2',
     quote:
-      'Migrating to Enterprise Cloudfront was seamless. We saw an immediate 40% reduction in our infrastructure costs and a significant improvement in performance for our global user base.',
+      'The flexibility Venator offers is a game-changer. We can scale our team based on project needs without the overhead of traditional hiring.',
     name: 'John Smith',
-    title: 'Head of Engineering, Stellar Solutions',
-    company: 'Stellar Solutions',
+    title: 'Head of Engineering, Future Systems',
+    company: 'Future Systems',
     logoId: 'logo-stellar-solutions',
   },
   {
     id: 'testimonial-3',
     quote:
-      'The security and compliance features of Enterprise Cloudfront are critical for our industry. We trust them with our most sensitive data, and they have consistently exceeded our expectations.',
+      "We've been consistently impressed with the caliber of engineers from Venator. They integrate seamlessly with our team and contribute from day one.",
     name: 'Emily Johnson',
-    title: 'CISO, Apex Dynamics',
-    company: 'Apex Dynamics',
+    title: 'CISO, SecureSoft',
+    company: 'SecureSoft',
     logoId: 'logo-apex-dynamics',
   },
 ];
