@@ -15,9 +15,6 @@ export function Clients() {
     <ScrollFadeIn>
       <div className="py-16 sm:py-24 bg-background">
         <div className="container mx-auto px-4">
-          <h2 className="text-center text-lg font-semibold leading-8 text-muted-foreground">
-            Powering the world’s most innovative businesses
-          </h2>
           <div className="mt-10 grid grid-cols-2 items-center gap-x-8 gap-y-10 sm:grid-cols-3 lg:grid-cols-5">
             {clientLogos.map((logoInfo) => {
               const logoImage = PlaceHolderImages.find(img => img.id === logoInfo.id);
