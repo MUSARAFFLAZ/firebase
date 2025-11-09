@@ -31,7 +31,7 @@ export default function PortalPage() {
                 </CardHeader>
                 <CardContent className="mt-6 flex flex-col items-center gap-4">
                     {portalLinks.map((link) => (
-                        <Button key={link.label} size="lg" className="w-full max-w-md rounded-full text-base py-6" asChild>
+                        <Button key={link.label} size="lg" className="w-full max-w-sm rounded-full text-base py-6" asChild>
                             <Link href={link.href} target="_blank" rel="noopener noreferrer">
                                 {link.label}
                                 <ArrowRight className="ml-2 h-5 w-5" />
