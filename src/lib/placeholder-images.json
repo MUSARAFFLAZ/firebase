@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract blue and white waves, suggesting cloud technology and data flow.",
+      "imageUrl": "https://images.unsplash.com/photo-1585854467604-cf2080ccef31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBibHVlfGVufDB8fHx8MTc2MjcyMTQxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract blue"
+    },
+    {
+      "id": "logo-quantum-inc",
+      "description": "Logo for Quantum Inc.",
+      "imageUrl": "https://images.unsplash.com/photo-1760037028517-e5cc6e3ebd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNoJTIwbG9nb3xlbnwwfHx8fDE3NjI2NjYxNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech logo"
+    },
+    {
+      "id": "logo-stellar-solutions",
+      "description": "Logo for Stellar Solutions.",
+      "imageUrl": "https://images.unsplash.com/photo-1602951107995-5cecca9b62de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXJjbGUlMjBsb2dvfGVufDB8fHx8MTc2MjY5MzAyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "circle logo"
+    },
+    {
+      "id": "logo-apex-dynamics",
+      "description": "Logo for Apex Dynamics.",
+      "imageUrl": "https://images.unsplash.com/photo-1691737833142-f41bed29717c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2VvbWV0cmljJTIwbG9nb3xlbnwwfHx8fDE3NjI3MjE0MTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "geometric logo"
+    }
+  ]
 }
