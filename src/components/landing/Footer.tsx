@@ -1,4 +1,4 @@
-import { Briefcase } from 'lucide-react';
+import { Mountain } from 'lucide-react';
 import Link from 'next/link';
 
 export function Footer() {
@@ -15,25 +15,21 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
           <div className="flex flex-col items-start">
             <Link href="/" className="flex items-center gap-2">
-              <Briefcase className="h-6 w-6 text-primary" />
-              <span className="text-xl font-bold text-white">Venator</span>
+              <Mountain className="h-6 w-6 text-primary" />
+              <span className="text-xl font-bold text-white">TechStar Marketing</span>
             </Link>
             <p className="mt-4 text-muted-foreground">
-              Scale your engineering team with top-tier remote talent.
+              Your partner in digital growth.
             </p>
           </div>
           <div className="md:col-span-2">
             <div className="grid grid-cols-2 gap-8 sm:grid-cols-4">
               <div>
-                <h3 className="font-semibold text-white">Product</h3>
+                <h3 className="font-semibold text-white">Services</h3>
                 <ul className="mt-4 space-y-2">
-                  {footerLinks.map((link) => (
-                    <li key={link.title}>
-                      <Link href={link.href} className="text-muted-foreground hover:text-white">
-                        {link.title}
-                      </Link>
-                    </li>
-                  ))}
+                  <li><Link href="#" className="text-muted-foreground hover:text-white">Web Development</Link></li>
+                  <li><Link href="#" className="text-muted-foreground hover:text-white">SEO</Link></li>
+                  <li><Link href="#" className="text-muted-foreground hover:text-white">Content Marketing</Link></li>
                 </ul>
               </div>
               <div>
@@ -63,7 +59,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-white/10 pt-8 text-center text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Venator. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} TechStar Marketing. All rights reserved.</p>
         </div>
       </div>
     </footer>

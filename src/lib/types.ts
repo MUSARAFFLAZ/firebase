@@ -1,12 +1,9 @@
 import type { LucideIcon } from 'lucide-react';
 
-export interface Product {
+export interface Feature {
   icon: LucideIcon;
-  name: string;
+  title: string;
   description: string;
-  features: string[];
-  price: string;
-  priceDetail: string;
 }
 
 export interface Testimonial {

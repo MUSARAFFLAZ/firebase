@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Header } from "@/components/landing/Header";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -20,24 +21,25 @@ export default function PortalPage() {
   ];
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#050505]">
+    <div className="flex min-h-screen flex-col bg-background">
       <Header />
       <main className="flex-1 flex items-center justify-center">
         <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
-            <div className="max-w-2xl mx-auto text-center">
-                 <h1 className="text-4xl font-bold tracking-tight text-white sm:text-6xl">Client Portal</h1>
-                 <p className="mt-6 text-lg text-muted-foreground">Quick access to your resources.</p>
-            </div>
-            <div className="mt-16 flex flex-col items-center gap-6">
-                {portalLinks.map((link) => (
-                    <Button key={link.label} size="lg" className="w-full max-w-md rounded-full text-lg py-8" asChild>
-                        <Link href={link.href} target="_blank" rel="noopener noreferrer">
-                            {link.label}
-                            <ArrowRight className="ml-2 h-5 w-5" />
-                        </Link>
-                    </Button>
-                ))}
-            </div>
+            <Card className="max-w-2xl mx-auto bg-secondary/50 border-primary/20">
+                <CardHeader className="text-center">
+                     <CardTitle className="text-4xl font-bold tracking-tight text-white sm:text-5xl">Client Portal</CardTitle>
+                </CardHeader>
+                <CardContent className="mt-6 flex flex-col items-center gap-4">
+                    {portalLinks.map((link) => (
+                        <Button key={link.label} size="lg" className="w-full max-w-md rounded-full text-base py-6" asChild>
+                            <Link href={link.href} target="_blank" rel="noopener noreferrer">
+                                {link.label}
+                                <ArrowRight className="ml-2 h-5 w-5" />
+                            </Link>
+                        </Button>
+                    ))}
+                </CardContent>
+            </Card>
         </div>
       </main>
     </div>
