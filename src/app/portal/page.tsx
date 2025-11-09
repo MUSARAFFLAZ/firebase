@@ -25,7 +25,7 @@ export default function PortalPage() {
       <Header />
       <main className="flex-1 flex items-center justify-center">
         <div className="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
-            <Card className="max-w-2xl mx-auto bg-secondary/50 border-primary/20">
+            <Card className="max-w-lg mx-auto bg-secondary/50 border-primary/20">
                 <CardHeader className="text-center">
                      <CardTitle className="text-4xl font-bold tracking-tight text-white sm:text-5xl">Client Portal</CardTitle>
                 </CardHeader>
