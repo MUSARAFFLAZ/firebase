@@ -5,8 +5,8 @@ import { cn } from '@/lib/utils';
 import { Analytics } from "@vercel/analytics/react"
 
 export const metadata: Metadata = {
-  title: 'Venator',
-  description: 'Scale Your Engineering Team',
+  title: 'TechStar Marketing',
+  description: 'Your Marketing Partner',
 };
 
 export default function RootLayout({
