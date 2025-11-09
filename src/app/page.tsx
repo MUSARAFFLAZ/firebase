@@ -1,6 +1,5 @@
 import { Header } from '@/components/landing/Header';
 import { Hero } from '@/components/landing/Hero';
-import { Clients } from '@/components/landing/Clients';
 import { ConsultationSection } from '@/components/landing/ConsultationSection';
 import { Features } from '@/components/landing/Features';
 import { Testimonials } from '@/components/landing/Testimonials';
@@ -13,7 +12,6 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <Clients />
         <ConsultationSection />
         <Features />
         <Testimonials />
