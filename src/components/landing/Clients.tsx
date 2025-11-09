@@ -13,7 +13,7 @@ export function Clients() {
 
   return (
     <ScrollFadeIn>
-      <div className="py-16 sm:py-24 bg-background">
+      <div className="py-16 sm:py-24 bg-black">
         <div className="container mx-auto px-4">
           <div className="mt-10 grid grid-cols-2 items-center gap-x-8 gap-y-10 sm:grid-cols-3 lg:grid-cols-5">
             {clientLogos.map((logoInfo) => {
