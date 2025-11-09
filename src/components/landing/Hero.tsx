@@ -1,8 +1,7 @@
 'use client';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ArrowRight, MoveRight } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { MoveRight } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -31,13 +30,10 @@ export function Hero() {
             We craft data-driven marketing strategies and build stunning websites that convert visitors into loyal customers.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button size="lg" className="rounded-full w-full sm:w-auto" asChild>
-                <Link href="#contact">
-                    Get a Free Proposal <ArrowRight className="ml-2 h-5 w-5" />
-                </Link>
-            </Button>
-            <Button size="lg" variant="outline" className="rounded-full bg-transparent text-white border-primary hover:bg-primary hover:text-primary-foreground w-full sm:w-auto">
-              Our Services <MoveRight className="ml-2 h-5 w-5" />
+            <Button asChild size="lg" variant="outline" className="rounded-full bg-transparent text-white border-primary hover:bg-primary hover:text-primary-foreground w-full sm:w-auto">
+              <Link href="#features">
+                Our Services <MoveRight className="ml-2 h-5 w-5" />
+              </Link>
             </Button>
           </div>
         </div>
